@@ -22,3 +22,4 @@ All default inputs are illustrative, not current market prices. See the in-app m
 ## License
 
 No license is granted by this package. The repository owner should choose an appropriate license before inviting redistribution or contributions.
+Public deployment of Beyond the Model Research Tool 01.
