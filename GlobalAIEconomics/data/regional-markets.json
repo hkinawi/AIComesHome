@@ -1,0 +1,119 @@
+{
+  "version": "0.2",
+  "reviewed": "2026-11-27",
+  "unit": "USD millions per year",
+  "note": "Mixed market definitions and vintages. Not a harmonized or additive dataset. Parent/submarket selections overlap. All growth, scope, eligibility, competitive share and capture parameters are illustrative.",
+  "markets": [
+    {
+      "id": "Africa",
+      "amount": 10500,
+      "year": 2026,
+      "type": "Published forecast; approximate chart reading",
+      "scope": "AI technologies market including ML, NLP, computer vision, robotics and autonomous/sensor technology.",
+      "source": "UNECA, Economic Report on Africa 2026, Figure 3.3, p. 99 (citing ITedge 2024)",
+      "url": "https://www.tralac.org/documents/resources/africa/7467-economic-report-on-africa-2026-uneca/file.html",
+      "note": "Approximate value from extracted chart; page image unavailable. Broad AI technology market, not GenAI-specific."
+    },
+    {
+      "id": "GCC",
+      "amount": 5950.549450549451,
+      "year": 2026,
+      "type": "Published forecast; converted to USD",
+      "scope": "Six GCC countries; broad AI market.",
+      "source": "Qatar Development Bank, Qatar's Artificial Intelligence Sector, Chart 4, p. 19 (Statista and team analysis)",
+      "url": "https://www.qdb.qa/-/media/qdbapp/publications-pdf/ai-detailed-report-10032025.pdf",
+      "note": "QAR 21.66B / 3.64 QAR per USD; QCB official fixed parity. Extracted table verified; page screenshot unavailable.",
+      "extraUrl": "https://www.qcb.gov.qa/en/Pages/MonetaryPolicyTools.aspx"
+    },
+    {
+      "id": "Southeast Asia (6 countries)",
+      "amount": 6591.900000000001,
+      "year": 2024,
+      "type": "Calculated sum of published estimates",
+      "scope": "Singapore, Thailand, Malaysia, Indonesia, Philippines and Vietnam only.",
+      "source": "ADB Brief 352, September 2025, Tables 1–2, p. 3",
+      "url": "https://www.adb.org/sites/default/files/publication/1080481/adb-brief-352-artificial-intelligence-cloud-computing.pdf",
+      "note": "Malaysia, Indonesia and Philippines are prorated by cloud spending weights in the source. Not all ASEAN members."
+    },
+    {
+      "id": "India",
+      "amount": 3336,
+      "year": 2024,
+      "type": "Published spending estimate",
+      "scope": "AI spending, including cloud-enabled and non-cloud AI; country only.",
+      "source": "ADB Brief 352, September 2025, Table 1, p. 3",
+      "url": "https://www.adb.org/sites/default/files/publication/1080481/adb-brief-352-artificial-intelligence-cloud-computing.pdf",
+      "note": "ADB reports IDC and Katz et al. estimates; not audited expenditure."
+    },
+    {
+      "id": "Singapore",
+      "amount": 4726,
+      "year": 2024,
+      "type": "Published spending estimate",
+      "scope": "AI spending, including cloud-enabled and non-cloud AI; country only.",
+      "source": "ADB Brief 352, September 2025, Table 1, p. 3",
+      "url": "https://www.adb.org/sites/default/files/publication/1080481/adb-brief-352-artificial-intelligence-cloud-computing.pdf",
+      "note": "ADB reports IDC and Katz et al. estimates; not audited expenditure."
+    },
+    {
+      "id": "Thailand",
+      "amount": 490.3,
+      "year": 2024,
+      "type": "Published spending estimate",
+      "scope": "AI spending, including cloud-enabled and non-cloud AI; country only.",
+      "source": "ADB Brief 352, September 2025, Table 1, p. 3",
+      "url": "https://www.adb.org/sites/default/files/publication/1080481/adb-brief-352-artificial-intelligence-cloud-computing.pdf",
+      "note": "ADB reports IDC and Katz et al. estimates; not audited expenditure."
+    },
+    {
+      "id": "Malaysia",
+      "amount": 486.5,
+      "year": 2024,
+      "type": "Published prorated estimate",
+      "scope": "AI spending, including cloud-enabled and non-cloud AI; country only.",
+      "source": "ADB Brief 352, September 2025, Table 2, p. 3",
+      "url": "https://www.adb.org/sites/default/files/publication/1080481/adb-brief-352-artificial-intelligence-cloud-computing.pdf",
+      "note": "Source prorates IDC regional spending using national cloud spending weights."
+    },
+    {
+      "id": "Indonesia",
+      "amount": 374.6,
+      "year": 2024,
+      "type": "Published prorated estimate",
+      "scope": "AI spending, including cloud-enabled and non-cloud AI; country only.",
+      "source": "ADB Brief 352, September 2025, Table 2, p. 3",
+      "url": "https://www.adb.org/sites/default/files/publication/1080481/adb-brief-352-artificial-intelligence-cloud-computing.pdf",
+      "note": "Source prorates IDC regional spending using national cloud spending weights."
+    },
+    {
+      "id": "Philippines",
+      "amount": 303.3,
+      "year": 2024,
+      "type": "Published prorated estimate",
+      "scope": "AI spending, including cloud-enabled and non-cloud AI; country only.",
+      "source": "ADB Brief 352, September 2025, Table 2, p. 3",
+      "url": "https://www.adb.org/sites/default/files/publication/1080481/adb-brief-352-artificial-intelligence-cloud-computing.pdf",
+      "note": "Source prorates IDC regional spending using national cloud spending weights."
+    },
+    {
+      "id": "Vietnam",
+      "amount": 211.2,
+      "year": 2024,
+      "type": "Published spending estimate",
+      "scope": "AI spending, including cloud-enabled and non-cloud AI; country only.",
+      "source": "ADB Brief 352, September 2025, Table 1, p. 3",
+      "url": "https://www.adb.org/sites/default/files/publication/1080481/adb-brief-352-artificial-intelligence-cloud-computing.pdf",
+      "note": "ADB reports IDC and Katz et al. estimates; not audited expenditure."
+    },
+    {
+      "id": "Latin America (17 countries)",
+      "amount": 11590,
+      "year": 2023,
+      "type": "Published expenditure estimate",
+      "scope": "17 Latin American countries, based on revenue of AI solutions and services providers.",
+      "source": "OECD Latin American Economic Outlook 2026, Figure 1.7 (ECLAC 2025)",
+      "url": "https://www.oecd.org/en/publications/latin-american-economic-outlook-2026_83a299be-en/full-report/unlocking-development-opportunities-for-latin-america-and-the-caribbean-in-a-changing-global-context_a7370eb8.html",
+      "note": "Coverage: Argentina, Bolivia, Brazil, Chile, Colombia, Costa Rica, Ecuador, El Salvador, Guatemala, Honduras, Mexico, Nicaragua, Panama, Paraguay, Peru, Dominican Republic, Uruguay."
+    }
+  ]
+}
